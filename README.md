@@ -62,4 +62,9 @@ While revenue growth is encouraging, sustainable profitability requires improved
 
 **File**
 
-https://docs.google.com/spreadsheets/u/0/d/15BAcrDu5lF3PJJ6K2vuUAEKwbeyDMw5wn-LAE4qNzi4/htmlview#gid=879903327
+[Healthcare Analytics Quarterly Report (raw).xlsx](https://github.com/user-attachments/files/25025098/Healthcare.Analytics.Quarterly.Report.raw.xlsx)
+
+[Healthcare Analyzed Quarterly Report.xlsx](https://github.com/user-attachments/files/25025161/Healthcare.Analyzed.Quarterly.Report.xlsx)
+
+[Healthcare Analytics Quarterly Report PDF.pdf](https://github.com/user-attachments/files/25025960/Healthcare.Analytics.Quarterly.Report.PDF.pdf)
+
